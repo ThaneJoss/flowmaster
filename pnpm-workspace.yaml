@@ -1,6 +1,5 @@
 packages:
   - .
-minimumReleaseAge: 10080
 minimumReleaseAgeIgnoreMissingTime: false
 trustLockfile: false
 strictDepBuilds: true
@@ -10,5 +9,7 @@ allowBuilds:
   sharp: true
   fsevents: true
 overrides:
+  "cross-spawn@7.0.6": 7.1.2
+  "ws@8.21.0": 8.23.0
   miniflare>sharp: 0.35.5
   miniflare>undici: 7.30.1
